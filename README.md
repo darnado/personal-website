@@ -1,4 +1,4 @@
-# Caledros Forge
+# Personal Website - Source code of caledrosforge.com
 
 Repository for my personal website, [Caledros Forge](https://caledrosforge.com), a space dedicated to showcasing my work and projects related to WordPress, including plugins and custom Gutenberg blocks.
 
