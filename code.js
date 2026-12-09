@@ -3,9 +3,6 @@
   var root = document.documentElement;
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  /* Year */
-  document.getElementById("year").textContent = new Date().getFullYear();
-
   /* Theme switch */
   var btn = document.getElementById("theme");
   function label() {
@@ -62,7 +59,7 @@
     "custom Gutenberg blocks.",
     "WordPress plugins.",
     "animated text.",
-    "3D inside the editor.",
+    "3D elements inside the editor.",
     "tools for designers.",
   ];
   var el = document.getElementById("type");
