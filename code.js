@@ -1,10 +1,8 @@
+import * as THREE from "three";
 /* ===== Theme switch + typewriter ===== */
 (function () {
   var root = document.documentElement;
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* Year */
-  document.getElementById("year").textContent = new Date().getFullYear();
 
   /* Theme switch */
   var btn = document.getElementById("theme");
@@ -62,7 +60,7 @@
     "custom Gutenberg blocks.",
     "WordPress plugins.",
     "animated text.",
-    "3D inside the editor.",
+    "3D elements inside the editor.",
     "tools for designers.",
   ];
   var el = document.getElementById("type");
@@ -95,7 +93,7 @@
 /* Hero 3D: blocks assemble into a frame, then drift and follow the pointer */
 (function () {
   var host = document.getElementById("scene");
-  if (!host || !window.THREE) return;
+  if (!host) return;
   var root = document.documentElement;
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var renderer;
