@@ -19,4 +19,4 @@ Repository for my personal website, [Caledros Forge](https://caledrosforge.com),
 
 ## Author
 
-David Arnado. Check my [GitHub](https://github.com/darnado)
+Created by **David Arnado**.
