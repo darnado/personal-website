@@ -1,3 +1,4 @@
+import * as THREE from "three";
 /* ===== Theme switch + typewriter ===== */
 (function () {
   var root = document.documentElement;
@@ -92,7 +93,7 @@
 /* Hero 3D: blocks assemble into a frame, then drift and follow the pointer */
 (function () {
   var host = document.getElementById("scene");
-  if (!host || !window.THREE) return;
+  if (!host) return;
   var root = document.documentElement;
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var renderer;
